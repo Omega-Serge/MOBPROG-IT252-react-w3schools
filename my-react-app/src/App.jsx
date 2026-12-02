@@ -7,6 +7,7 @@ function App() {
       <h2>Happy 2026 SoCITFest!</h2>
       <h2>Have a good long weekend and holiday.</h2>
       <h3>Serge Angelo B. Oliquiano</h3>
+      <LegacyBadge />
     </div>
   );
 }
