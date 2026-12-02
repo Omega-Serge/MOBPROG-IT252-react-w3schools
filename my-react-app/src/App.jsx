@@ -1,3 +1,5 @@
+import LegacyBadge from './components/LegacyBadge';
+
 function App() {
   return (
     <div className="App">
