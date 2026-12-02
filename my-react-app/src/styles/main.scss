@@ -1,37 +1,31 @@
 $primary-color: #3498db;
 $bg-color: #f4f4f4;
 $text-color: #333;
-
 @mixin center {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+ display: flex;
+ justify-content: center;
+ align-items: center;
 }
-
 .App {
-  @include center;
-  flex-direction: column;
-  min-height: 100vh;
-  background-color: $bg-color;
-  color: $text-color;
-
-  h1 {
-    color: $primary-color;
-  }
-
-  h2 {
-    font-weight: normal;
-  }
-
-  h3 {
-    margin-top: 20px;
-    padding: 10px 20px;
-    border-radius: 8px;
-    background-color: $primary-color;
-    color: white;
-
-    &:hover {
-      background-color: darken($primary-color, 10%);
-    }
-  }
+ @include center;
+ flex-direction: column;
+ min-height: 100vh;
+ background-color: $bg-color;
+ color: $text-color;
+ h1 {
+   color: $primary-color;
+ }
+ h2 {
+   font-weight: normal;
+ }
+ h3 {
+   margin-top: 20px;
+   padding: 10px 20px;
+   border-radius: 8px;
+   background-color: $primary-color;
+   color: white;
+&:hover {
+     background-color: darken($primary-color, 10%);
+   }
+ }
 }
